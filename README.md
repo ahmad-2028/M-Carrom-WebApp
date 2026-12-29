@@ -1,6 +1,6 @@
 # M-Carrom
 
-Play carrom your way: challenge a friend online, take on a bot, or enjoy a quick offline match.
+Play **Ad Free** carrom your way: challenge a friend online, take on a bot, or enjoy a quick offline match.
 
 ## What you can do
 
