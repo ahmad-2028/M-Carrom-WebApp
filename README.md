@@ -75,3 +75,13 @@ npm test
 ## Sound credits
 
 Game sound effects are CC0 recordings from [OpenGameArt](https://opengameart.org/): Kenney's *54 Casino Sound Effects* (coin hits and pocket tap), rubberduck's *100 CC0 Metal and Wood SFX* (rail knock), *UI Sound Effects* (foul buzz, queen-cover chime, and timeout tone), *Win sound* (match victory), and *Game Over Trumpet SFX* (match defeat).
+
+<div align="center">
+
+Made by **[Ahmad](https://meshid.online/ahm19)** <br>
+You can pay a visit to my NFC Business **[MESHID](https://meshid.online)** <br>
+My portfolio **[Ahmad Hussain](https://knowahmad.meshid.online)** <br>
+If you like and use my work, **[Support ME](https://supportkori.com/ahm27)** 🌷 <br>
+⭐ If this template helps you, give the repo a star!
+
+</div>
